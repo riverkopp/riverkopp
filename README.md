@@ -42,7 +42,7 @@ I'm one of the deepest technical owners of a Kafka-as-a-Service platform: 1,000+
 
 #### Elsewhere
 
-- IEEE-published - "AI Sentiment Analysis for social media brands" - 9659615
+- IEEE-published - AI Sentiment Analysis for social media brands - 9659615
 - Google Cloud Certified - Cloud Digital Leader
 - B.S. Software Engineering, St. Cloud State University
 
