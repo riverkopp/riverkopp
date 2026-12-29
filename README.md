@@ -1,4 +1,4 @@
-## Howdy, I'm Caleb
+## Howdy, I'm River
 
 Senior Platform Engineer at Optum, where I help keep healthcare data streaming at scale.
 
@@ -48,7 +48,7 @@ I'm one of the deepest technical owners of a Kafka-as-a-Service platform: 1,000+
 
 
 <!--
-**CalebmKopp/calebmkopp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**riverkopp/riverkopp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
